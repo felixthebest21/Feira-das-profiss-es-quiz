@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div class="quiz-container" id="quiz">
+        <div class="quiz-header">
+            <h2>Quiz de Conhecimentos Gerais</h2>
+        </div>
+        
+        <div id="question-area">
+            <h3 id="question-text">Carregando pergunta...</h3>
+            
+            <div class="options-list">
+                <button class="option-btn" onclick="checkAnswer(0)">Opção A</button>
+                <button class="option-btn" onclick="checkAnswer(1)">Opção B</button>
+                <button class="option-btn" onclick="checkAnswer(2)">Opção C</button>
+                <button class="option-btn" onclick="checkAnswer(3)">Opção D</button>
+            </div>
+        </div>
+
+        <button id="next-btn" onclick="nextQuestion()">Próxima Pergunta</button>
+    </div>
+
+    <div class="quiz-container result-container" id="result">
+        <h2>Quiz Finalizado!</h2>
+        <p class="score-text">Você acertou <span id="score-count" class="score-highlight">0</span> de <span id="total-count" class="score-highlight">0</span> perguntas.</p>
+        <button id="restart-btn" onclick="restartQuiz()">Tentar Novamente</button>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

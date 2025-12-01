@@ -1,0 +1,154 @@
+/* Importa a fonte para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* A caixa principal do Quiz */
+.quiz-container {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    width: 100%;
+    max-width: 450px; 
+    overflow: hidden;
+    padding: 30px;
+}
+
+.quiz-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.quiz-header h2 {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+#question-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.options-list {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+/* O estilo base dos botões */
+.option-btn {
+    background-color: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 15px 20px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+    text-align: left;
+    width: 100%;
+    outline: none;
+}
+
+.option-btn:hover:not([disabled]) {
+    background-color: #f9f9f9;
+    border-color: #ccc;
+}
+
+/* --- ESTADOS DE COR (O JavaScript adiciona estas classes) --- */
+
+/* Resposta Correta (Verde) */
+.option-btn.correct {
+    background-color: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+    font-weight: 600;
+}
+
+/* Resposta Errada (Vermelho) */
+.option-btn.incorrect {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+    font-weight: 600;
+}
+
+/* Desabilitar botões após o clique */
+.option-btn[disabled] {
+    cursor: default;
+    opacity: 0.9;
+}
+
+/* Botão de Próxima Pergunta */
+#next-btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background-color: #3498db; 
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: none; 
+}
+
+#next-btn:hover {
+     background-color: #2980b9;
+}
+
+/* Tela de Resultado Final */
+.result-container {
+    text-align: center;
+    display: none; 
+}
+
+.result-container h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.score-text {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.score-highlight {
+    color: #3498db;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+#restart-btn {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    background-color: #27ae60;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
